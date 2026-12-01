@@ -6,3 +6,4 @@ dist
 .env.local
 EOF
 git init && git add . && git commit -m "Initial commit: Packet-Defense tower defense game"
+git branch -M main && git remote set-url origin https://github.com/Sajan317/packet-defense.git && git push -u origin main
