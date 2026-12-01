@@ -1,0 +1,8 @@
+cat << 'EOF' > .gitignore
+node_modules
+dist
+.vite
+.env
+.env.local
+EOF
+git init && git add . && git commit -m "Initial commit: Packet-Defense tower defense game"
